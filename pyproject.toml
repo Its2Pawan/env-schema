@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "env-schema"
+version = "0.1.0"
+description = ".env validation and typed config for Python: schema fields, collect-all errors, secret masking, .env.example generation. Stdlib only."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+    { name = "Pawan Kumar" },
+]
+keywords = [
+    "env",
+    "dotenv",
+    "environment-variables",
+    "config",
+    "configuration",
+    "validation",
+    "schema",
+    "typed-config",
+    "secret-masking",
+    "envguard",
+    "settings",
+    "12-factor",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: System :: Systems Administration",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://its2pawan.us.ci"
+Repository = "https://github.com/Its2Pawan"
+Documentation = "https://its2pawan.github.io/its2pawan-hq/"
+Issues = "https://github.com/Its2Pawan"
+Sponsor = "https://github.com/sponsors/ALLAY-XD-20"
+
+[tool.setuptools.packages.find]
+where = ["src"]
