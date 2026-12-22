@@ -3,7 +3,7 @@ requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "env-schema"
+name = "dotenv-schema"
 version = "0.1.0"
 description = ".env validation and typed config for Python: schema fields, collect-all errors, secret masking, .env.example generation. Stdlib only."
 readme = "README.md"
@@ -36,6 +36,7 @@ classifiers = [
     "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
     "Topic :: Software Development :: Libraries :: Python Modules",
     "Topic :: System :: Systems Administration",
     "Typing :: Typed",
@@ -44,9 +45,9 @@ dependencies = []
 
 [project.urls]
 Homepage = "https://its2pawan.us.ci"
-Repository = "https://github.com/Its2Pawan"
+Repository = "https://github.com/Its2Pawan/env-schema"
 Documentation = "https://its2pawan.github.io/its2pawan-hq/"
-Issues = "https://github.com/Its2Pawan"
+Issues = "https://github.com/Its2Pawan/env-schema/issues"
 Sponsor = "https://github.com/sponsors/ALLAY-XD-20"
 
 [tool.setuptools.packages.find]
