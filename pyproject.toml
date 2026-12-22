@@ -3,7 +3,7 @@ requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "dotenv-schema"
+name = "env-schema-kit"
 version = "0.1.0"
 description = ".env validation and typed config for Python: schema fields, collect-all errors, secret masking, .env.example generation. Stdlib only."
 readme = "README.md"
