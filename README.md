@@ -16,9 +16,26 @@ Keywords: `env`, `dotenv`, `environment-variables`, `config`, `validation`,
 
 ## Install
 
+Direct from GitHub — this works today, before the first PyPI release:
+
+```bash
+pip install git+https://github.com/Its2Pawan/env-schema
+```
+
+Pin a release tag once one exists:
+
+```bash
+pip install git+https://github.com/Its2Pawan/env-schema@v0.1.0
+```
+
+From PyPI — after the first PyPI publish (see
+[docs/PUBLISHING.md](docs/PUBLISHING.md)):
+
 ```bash
 pip install env-schema
 ```
+
+Requires Python >= 3.9. No runtime dependencies.
 
 ## Quickstart
 
